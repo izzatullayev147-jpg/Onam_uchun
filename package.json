@@ -1,0 +1,1 @@
+{"name":"onajon-sovga","version":"1.0.0","private":true,"description":"Onajon uchun animatsiyali tug‘ilgan kun sovg‘asi","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
